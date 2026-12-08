@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rodricksz4h5/canspect",
+  "title": "canspect",
+  "description": "Inspect CAN bus logs (candump, Vector ASC, BLF) with a DBC: IDs, timing, decoded signals, stats, CSV",
+  "repository": {
+    "url": "https://github.com/rodricksz4h5/canspect",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "canspect-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

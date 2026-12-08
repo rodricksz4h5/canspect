@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canspect-mcp"
+version = "0.1.0"
+description = "MCP server for CAN bus logs (candump, Vector ASC, BLF) with DBC decoding: run it with uvx canspect-mcp"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "rodricksz4h5" }]
+keywords = ["can", "can bus", "dbc", "candump", "vector", "blf", "automotive", "mcp", "mcp-server"]
+classifiers = [
+    "Topic :: Scientific/Engineering",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = ["canspect[mcp]==0.1.0"]
+
+[project.urls]
+Homepage = "https://github.com/rodricksz4h5/canspect"
+
+[project.scripts]
+canspect-mcp = "canspect.mcp_server:main"
+
+[tool.setuptools]
+packages = []
